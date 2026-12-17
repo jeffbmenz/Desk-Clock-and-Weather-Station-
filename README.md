@@ -60,6 +60,4 @@ The system uses Wi-Fi connectivity to synchronise time through an NTP server and
 4. Weather information is retrieved from the Open-Meteo API.
 5. The OLED displays information in three selectable modes.
 
-## Author
 
-Electrical and Electronic Engineering Student
