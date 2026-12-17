@@ -38,19 +38,20 @@ The system uses Wi-Fi connectivity to synchronise time through an NTP server and
 
 ### Physical Prototype
 
-![Prototype](images/prototype_overview.jpg)
+![Prototype](photo_1_2026-11-17_13-09-08.webp)
 
 ### Clock Mode
 
-![Clock Mode](images/clock_mode.jpg)
+![Clock Mode](photo_2_2026-11-17_13-09-08.webp)
+
 
 ### Room Monitoring
 
-![Room Monitoring](images/room_monitoring.jpg)
+![Room Monitoring](photo_3_2026-11-17_13-09-08.webp)
 
 ### Weather Display
 
-![Weather Display](images/weather_display.jpg)
+![Weather Display](photo_4_2026-11-17_13-09-08.webp)
 
 ## How It Works
 
