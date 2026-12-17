@@ -34,19 +34,23 @@ The system uses Wi-Fi connectivity to synchronise time through an NTP server and
 - ArduinoJson
 - ESP32 Wi-Fi and HTTPClient libraries
 
-## Project Images
+## Pin Connections
 
-### Physical Prototype
-![Prototype](photo_1_2026-11-17_13-09-08.webp)
+The following table describes the hardware connections between the ESP32 and its peripherals.
 
-### Clock Mode
-![Clock Mode](photo_2_2026-11-17_13-09-08.webp)
+| Component | Pin | ESP32 GPIO |
+|---|---|---|
+| DHT11 | DATA | GPIO 4 |
+| DHT11 | VCC | 3.3V |
+| DHT11 | GND | GND |
+| OLED SSD1306 | SDA | GPIO 21 |
+| OLED SSD1306 | SCL | GPIO 22 |
+| OLED SSD1306 | VCC | 3.3V |
+| OLED SSD1306 | GND | GND |
+| Push Button | Terminal 1 | GPIO 13 |
+| Push Button | Terminal 2 | GND |
 
-### Room Monitoring
-![Room Monitoring](photo_3_2026-11-17_13-09-08.webp)
-
-### Weather Display
-![Weather Display](photo_4_2026-11-17_13-09-08.webp)
+**Note:** The push button uses the ESP32 internal pull-up resistor through `INPUT_PULLUP`. The OLED uses the ESP32 I2C interface.
 
 ## How It Works
 
